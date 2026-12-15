@@ -1,0 +1,16 @@
+MarkUs (inferred)                         Socc  83%   Base 100%   Bask   8%   all 13 errors predicted Baseball
+
+no change                                 91.9%   Socc  90% Base  94% Bask  92%   wrong rows predicted as {'Baseball': 13, 'Basketball': 4, 'Soccer': 4}
+'places' options not recognised           82.6%   Socc  81% Base  99% Bask  67%   wrong rows predicted as {'Baseball': 41, 'Soccer': 3, 'Basketball': 1}
+'seasons' options not recognised          89.5%   Socc  90% Base  94% Bask  85%   wrong rows predicted as {'Baseball': 16, 'Soccer': 10, 'Basketball': 1}
+'music' options not recognised            90.3%   Socc  88% Base  93% Bask  90%   wrong rows predicted as {'Baseball': 15, 'Soccer': 5, 'Basketball': 5}
+ALL multi-select options not recognised   65.9%   Socc  78% Base 100% Bask  20%   wrong rows predicted as {'Baseball': 75, 'Soccer': 13}
+at most 2 options ticked per question     85.3%   Socc  86% Base  99% Bask  71%   wrong rows predicted as {'Baseball': 30, 'Soccer': 7, 'Basketball': 1}
+at most 1 option ticked per question      78.3%   Socc  83% Base 100% Bask  52%   wrong rows predicted as {'Baseball': 45, 'Soccer': 11}
+Likert answers not recognised             86.0%   Socc  80% Base  79% Bask  99%   wrong rows predicted as {'Basketball': 26, 'Baseball': 9, 'Soccer': 1}
+ease and price not recognised             88.8%   Socc  91% Base  84% Bask  92%   wrong rows predicted as {'Baseball': 12, 'Soccer': 11, 'Basketball': 6}
+'food' text blank                         90.7%   Socc  87% Base  92% Bask  93%   wrong rows predicted as {'Baseball': 15, 'Basketball': 8, 'Soccer': 1}
+'colour' text blank                       86.4%   Socc  86% Base  87% Bask  86%   wrong rows predicted as {'Baseball': 17, 'Basketball': 10, 'Soccer': 8}
+'song' text blank                         85.3%   Socc  71% Base  93% Bask  92%   wrong rows predicted as {'Baseball': 21, 'Basketball': 13, 'Soccer': 4}
+'feeling' text blank                      91.5%   Socc  88% Base  94% Bask  92%   wrong rows predicted as {'Baseball': 16, 'Basketball': 4, 'Soccer': 2}
+all free text blank                       66.7%   Socc  23% Base  90% Bask  87%   wrong rows predicted as {'Baseball': 51, 'Basketball': 35}

@@ -1,0 +1,6 @@
+3600 synthetic rows; places ticked per row: {'Baseball': 1.2, 'Basketball': 1.6, 'Soccer': 1.6}
+
+submitted pred.py             63.7%   Socc  26% Base  98% Bask  67%   wrong rows predicted as {'Baseball': 1225, 'Soccer': 68, 'Basketball': 13}
+random forest (tuned)         73.2%   Socc  37% Base  95% Bask  87%   wrong rows predicted as {'Baseball': 854, 'Soccer': 77, 'Basketball': 33}
+logistic regression           73.4%   Socc  35% Base  96% Bask  89%   wrong rows predicted as {'Baseball': 818, 'Soccer': 92, 'Basketball': 48}
+Bernoulli NB (refit check)    63.7%   Socc  26% Base  98% Bask  67%   wrong rows predicted as {'Baseball': 1225, 'Soccer': 68, 'Basketball': 13}

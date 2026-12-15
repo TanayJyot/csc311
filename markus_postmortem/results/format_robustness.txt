@@ -1,0 +1,15 @@
+261 held-out rows (87 respondents)
+
+training format                                             91.2%   Socc  90% Base  93% Bask  91%   wrong rows predicted as {'Baseball': 15, 'Basketball': 8}
+no id/label, columns shuffled                               91.2%   Socc  90% Base  93% Bask  91%   wrong rows predicted as {'Baseball': 15, 'Basketball': 8}
+Windows line endings + BOM                                  91.2%   Socc  90% Base  93% Bask  91%   wrong rows predicted as {'Baseball': 15, 'Basketball': 8}
+multi-select: ', ' separator / extra spaces                 91.2%   Socc  90% Base  93% Bask  91%   wrong rows predicted as {'Baseball': 15, 'Basketball': 8}
+multi-select: 'Hip hop' for 'Hip-hop'                       90.4%   Socc  90% Base  93% Bask  89%   wrong rows predicted as {'Baseball': 15, 'Basketball': 8, 'Soccer': 2}
+multi-select: 'School/university' wording                   90.8%   Socc  90% Base  93% Bask  90%   wrong rows predicted as {'Baseball': 16, 'Basketball': 8}
+Likert written as numbers 1-5                               87.7%   Socc  82% Base  85% Bask  97%   wrong rows predicted as {'Basketball': 21, 'Baseball': 11}
+multi-select: Title Case ('Indoor Facility')                78.9%   Socc  86% Base  99% Bask  52%   wrong rows predicted as {'Baseball': 50, 'Soccer': 4, 'Basketball': 1}
+multi-select: lower case ('indoor facility')                70.5%   Socc  85% Base 100% Bask  26%   wrong rows predicted as {'Baseball': 70, 'Soccer': 7}
+multi-select: ';' separator                                 72.0%   Socc  85% Base 100% Bask  31%   wrong rows predicted as {'Baseball': 66, 'Soccer': 7}
+multi-select: '|' separator                                 72.0%   Socc  85% Base 100% Bask  31%   wrong rows predicted as {'Baseball': 66, 'Soccer': 7}
+multi-select: list style "['Indoor facility', ...]"         70.5%   Socc  85% Base 100% Bask  26%   wrong rows predicted as {'Baseball': 70, 'Soccer': 7}
+multi-select: one column per option                        CRASH ValueError: Data must be 1-dimensional, got ndarray of shape (261, 7) in

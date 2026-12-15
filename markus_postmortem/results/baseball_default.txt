@@ -1,0 +1,23 @@
+Average options ticked per row (861 training rows):
+  places   Baseball 3.1  Basketball 5.2  Soccer 4.5
+  seasons  Baseball 2.5  Basketball 3.3  Soccer 2.4
+  music    Baseball 1.8  Basketball 2.0  Soccer 2.1
+
+P(option ticked) for the strongest Basketball cues:
+  places=Indoor facility                 Baseball 0.24  Basketball 0.96  Soccer 0.63
+  seasons=Winter                         Baseball 0.06  Basketball 0.59  Soccer 0.08
+  places=School or university facility   Baseball 0.75  Basketball 0.95  Soccer 0.89
+
+Score of a row with every feature off (nothing ticked, nothing recognised):
+  Baseball -23.1  Basketball -36.1  Soccer -29.7  -> predicts Baseball
+
+Answers most Basketball rows give, whose ABSENCE pushes a row most from Basketball toward Baseball:
+  feature                                  shift (nats)  P(on | Basketball)
+  places=Indoor facility                          +4.38                0.96
+  seasons=Winter                                  +3.13                0.59
+  music=Hip-hop or rap                            +2.70                0.84
+  places=At home or nearby                        +2.49                0.64
+  places=Community recreation facility            +2.01                0.88
+  places=School or university facility            +1.78                0.95
+  injury                                          +1.77                0.69
+  ease                                            +1.64                0.60
